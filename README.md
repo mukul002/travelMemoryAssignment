@@ -79,8 +79,8 @@ Final count:
 
 📸 **AMI creation & new instances**
 
+<img width="1253" height="244" alt="Screenshot 2025-12-23 at 4 34 20 AM" src="https://github.com/user-attachments/assets/a0066c3a-1e2c-4c68-8453-069f4eeb12d3" />
 
-<img width="414" height="366" alt="image" src="https://github.com/user-attachments/assets/a950fb22-b9b5-4733-b26a-1b5b65b65c29" />
 
 
 ---
@@ -97,7 +97,7 @@ Two target groups were created:
 
 📸 **Frontend target group healthy**
 
-<img width="1258" height="711" alt="image" src="https://github.com/user-attachments/assets/cfc5a92d-d72e-49db-ac91-fbd7a4787ab4" />
+<img width="1272" height="736" alt="Screenshot 2025-12-23 at 4 33 17 AM" src="https://github.com/user-attachments/assets/8c65efee-1b2a-45a5-8982-77a9ffd8cc6a" />
 
 
 ### Backend Target Group
@@ -107,7 +107,8 @@ Two target groups were created:
 * Targets: 2 Backend EC2 instances
 
 📸 **Backend target group healthy**
-<img width="1258" height="711" alt="image" src="https://github.com/user-attachments/assets/07bc73b9-e772-4f63-98cf-8d982cd96eba" />
+<img width="1251" height="754" alt="Screenshot 2025-12-23 at 4 33 46 AM" src="https://github.com/user-attachments/assets/cfd0844f-d245-43f0-b3f6-985dc72e2a52" />
+
 
 
 ---
@@ -123,7 +124,7 @@ We created **two Application Load Balancers**:
 * Forward → Backend target group
 
 📸 **Backend ALB listener & certificate**
-<img width="1259" height="728" alt="image" src="https://github.com/user-attachments/assets/5cbf360e-270b-46b9-ad8f-4116840f4d3d" />
+<img width="1255" height="718" alt="Screenshot 2025-12-23 at 4 31 56 AM" src="https://github.com/user-attachments/assets/c06a023f-c2e2-42f6-8dc9-7188cc2742ba" />
 
 
 ### Frontend ALB
@@ -134,7 +135,8 @@ We created **two Application Load Balancers**:
 
 📸 **Frontend ALB listener & certificate**
 
-<img width="1272" height="732" alt="image" src="https://github.com/user-attachments/assets/f763cff4-d3a5-4065-9109-33e644e46f63" />
+<img width="1467" height="787" alt="Screenshot 2025-12-23 at 4 31 18 AM" src="https://github.com/user-attachments/assets/0e4c9d70-be63-496b-94c8-157bdb2fcba5" />
+
 
 
 ---
@@ -197,6 +199,10 @@ Domain registrar (Namecheap) was updated to use:
 📸 **Backend working**
 
 <img width="1441" height="117" alt="Screenshot 2025-12-23 at 1 30 12 AM" src="https://github.com/user-attachments/assets/d1e4dfac-8079-4237-bfbc-adf9e20dcbb9" />
+
+** Database 
+<img width="1198" height="654" alt="Screenshot 2025-12-23 at 4 35 00 AM" src="https://github.com/user-attachments/assets/aaace41a-ffc2-46bf-8d33-d585e2bae132" />
+
 
 
 ---
